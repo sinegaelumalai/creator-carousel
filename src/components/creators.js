@@ -1,44 +1,47 @@
 export const creators = [
   {
     id: 1,
-    title: "Web Designer",
-    image: "https://picsum.photos/300/500?1",
-    description: "Crafts responsive websites with modern layouts and engaging user experiences."
+    title: 'Web designer',
+    description: 'Specializes in layouts, interfaces and visuals for websites.',
+    image: 'https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=600',
+    tag: 'WD',
+    tagColor: '#ec4899',
+    stars: 4,
   },
   {
     id: 2,
-    title: "UI/UX Designer",
-    image: "https://picsum.photos/300/500?2",
-    description: "Designs intuitive interfaces focused on usability and customer satisfaction."
+    title: 'UI/UX designer',
+    description: 'Focuses on the user interface level and user experience.',
+    image: 'https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=600',
+    tag: 'UX',
+    tagColor: '#f97316',
+    stars: 5,
   },
   {
     id: 3,
-    title: "Graphic Designer",
-    image: "https://picsum.photos/300/500?3",
-    description: "Creates impactful visuals that communicate ideas and strengthen brand identity."
+    title: 'Graphic design',
+    description: 'Design is a formal response to a strategic question.',
+    image: 'https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=800',
+    tag: 'GD',
+    tagColor: '#6366f1',
+    stars: 5,
   },
   {
     id: 4,
-    title: "Content Creator",
-    image: "https://picsum.photos/300/500?4",
-    description: "Develops engaging content that connects with audiences across digital platforms."
+    title: 'Content Creator',
+    description: 'Creator will create content for the creator.',
+    image: 'https://images.pexels.com/photos/5483077/pexels-photo-5483077.jpeg?auto=compress&cs=tinysrgb&w=600',
+    tag: 'CC',
+    tagColor: '#10b981',
+    stars: 4,
   },
   {
     id: 5,
-    title: "Video Editor",
-    image: "https://picsum.photos/300/500?5",
-    description: "Transforms raw footage into compelling stories through creative editing."
-  },
-  {
-    id: 6,
-    title: "Motion Designer",
-    image: "https://picsum.photos/300/500?6",
-    description: "Brings ideas to life through animations, motion graphics, and visual effects."
-  },
-  {
-    id: 7,
-    title: "Digital Marketer",
-    image: "https://picsum.photos/300/500?7",
-    description: "Drives online growth using SEO, social media, advertising, and analytics."
+    title: 'Video editor',
+    description: 'Video editor will bring the self movement and the visuals.',
+    image: 'https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg?auto=compress&cs=tinysrgb&w=600',
+    tag: 'IA',
+    tagColor: '#14b8a6',
+    stars: 4,
   },
 ];
